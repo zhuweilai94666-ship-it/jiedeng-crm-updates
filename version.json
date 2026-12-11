@@ -1,0 +1,6 @@
+{
+  "version": "4.2",
+  "url": "https://cdn.jsdelivr.net/gh/zhuweilai94666-ship-it/jiedeng-crm-updates@main/releases/server-v4.2.py",
+  "sha256": "acf8c3d7471b8609f2323d14167c1a5d722f9a59b9ecbf463110b8d886369ee1",
+  "notes": "自动同步升级 + 主管权限与多角色叠加 + 角色数据权限"
+}
